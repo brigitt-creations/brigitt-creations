@@ -4,3 +4,47 @@
   display: block;
   background: #f8f2e9;
 }#eee3d7}.productinfo{padding:15px}.productcat{font:10px Arial;letter-spacing:1px;text-transform:uppercase;color:var(--clay)}.product h3{font-size:20px;font-weight:normal;margin:7px 0}.productinfo p{font:13px/1.6 Arial;color:var(--muted);min-height:40px}.productfoot{display:flex;justify-content:space-between;align-items:center;gap:8px}.smallbtn{padding:10px 12px}.muted{font:13px/1.6 Arial;color:var(--muted)}.center{text-align:center;margin-top:22px}.contact{text-align:center;padding:55px 20px;background:#e8ddcf}.contact .button{margin:10px}.email{font:13px Arial;color:var(--muted)}footer{text-align:center;background:var(--brown);color:#f8f2e9;padding:26px;font:13px Arial}footer img{width:125px;max-height:90px;object-fit:contain}footer p{opacity:.8}.cartbar{position:sticky;bottom:0;background:var(--paper);border-top:1px solid var(--line);padding:12px max(5vw,20px);display:flex;justify-content:space-between;align-items:center;font:14px Arial;z-index:3}.setupnotice{padding:25px;background:var(--paper);border:1px solid var(--line);text-align:center;grid-column:1/-1}.adminbody{min-height:100vh}.adminwrap{max-width:850px;margin:38px auto;padding:0 18px 60px}.adminpanel{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:24px;margin:18px 0}.adminpanel h1{font-size:34px;font-weight:normal}.adminpanel h2{font-size:24px;font-weight:normal;margin:0 0 18px}.adminpanel form{display:grid;gap:14px}.adminpanel label{display:grid;gap:7px;font:13px Arial;color:var(--muted)}input,textarea{width:100%;padding:11px;border:1px solid var(--line);border-radius:4px;background:white;font:14px Arial;color:var(--brown)}input[type=file]{padding:9px}.check{display:flex!important;align-items:center;grid-template-columns:18px 1fr}.check input{width:auto}.twocol{display:grid;grid-template-columns:1fr 1fr;gap:14px}.actions,.dashhead{display:flex;align-items:center;justify-content:space-between;gap:12px}.secondary{background:#e8ddcf;color:var(--brown)}.danger{background:#8c4135}.status{font:13px Arial;color:#4f704b}.status.error{color:#a33}.adminitem{display:flex;align-items:center;gap:10px;border-top:1px solid var(--line);padding:12px 0}.adminitem img{width:58px;height:58px;object-fit:cover;background:#eee}.adminitemtext{flex:1;display:grid;gap:5px;font:13px Arial}.adminitemtext span{color:var(--muted);font-size:12px}.tiny{padding:8px 10px;font-size:12px}.adminwrap [hidden]{display:none!important}@media(max-width:650px){.top{align-items:flex-start}.top nav{gap:10px;flex-wrap:wrap;justify-content:flex-end}.top nav a:not(.navbutton){display:none}.brand img{width:112px}.hero{padding:60px 24px}.product img{height:230px}.twocol{grid-template-columns:1fr}.adminitem{flex-wrap:wrap}.adminitemtext{min-width:55%}.dashhead{align-items:flex-start}.cartbar{gap:10px}}
+/* Bandeau principal Brigitt Créations */
+.top {
+  background: #80624c !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 25px 20px !important;
+  gap: 15px !important;
+}
+
+.top .brand {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  color: white !important;
+  text-align: center !important;
+}
+
+.top .brand img {
+  width: 380px !important;
+  max-width: 85vw !important;
+  max-height: 220px !important;
+  object-fit: contain !important;
+}
+
+.top .brand span {
+  color: white !important;
+}
+
+.top nav {
+  justify-content: center !important;
+  flex-wrap: wrap !important;
+  color: white !important;
+}
+
+.top nav a {
+  color: white !important;
+}
+
+.top .navbutton {
+  border-color: #e6d8c8 !important;
+}
+ 
