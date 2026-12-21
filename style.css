@@ -22,15 +22,17 @@
 }
 
 /* Grand logo au centre */
+
 .hero-logo {
   display: block !important;
-  width: 320px !important;
-  max-width: 85% !important;
+  width: 380px !important;
+  max-width: 90% !important;
   height: auto !important;
-  max-height: 230px !important;
+  max-height: 260px !important;
   object-fit: contain !important;
   margin: 0 auto 20px !important;
 }
+
 
 .hero h1,
 .hero p:not(.eyebrow) {
