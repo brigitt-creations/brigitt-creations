@@ -25,10 +25,10 @@
 
 .hero-logo {
   display: block !important;
-  width: 380px !important;
-  max-width: 90% !important;
+  width: 440px !important;
+  max-width: 92% !important;
   height: auto !important;
-  max-height: 260px !important;
+  max-height: 300px !important;
   object-fit: contain !important;
   margin: 0 auto 20px !important;
 }
