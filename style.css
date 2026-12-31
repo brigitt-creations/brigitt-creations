@@ -49,3 +49,69 @@
     width: 300px !important;
   }
 }
+
+/* Agrandissement des photos */
+.image-lightbox {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  background: rgba(40, 28, 20, .94);
+  align-items: center;
+  justify-content: center;
+  padding: 45px;
+}
+
+.image-lightbox.active {
+  display: flex;
+}
+
+.lightbox-photo {
+  max-width: 90vw;
+  max-height: 85vh;
+  object-fit: contain;
+  cursor: zoom-in;
+}
+
+.lightbox-photo.zoomed {
+  transform: scale(1.7);
+  cursor: zoom-out;
+}
+
+.close-lightbox,
+.lightbox-prev,
+.lightbox-next {
+  position: absolute;
+  color: white;
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+  font-size: 35px;
+}
+
+.close-lightbox {
+  top: 15px;
+  right: 25px;
+}
+
+.lightbox-prev { left: 15px; }
+.lightbox-next { right: 15px; }
+
+.lightbox-counter {
+  position: absolute;
+  bottom: 15px;
+  color: white;
+  font: 14px Arial;
+}
+
+body.lightbox-open {
+  overflow: hidden;
+}
+
+@media(max-width:650px) {
+  .image-lightbox { padding: 35px 12px; }
+  .lightbox-photo {
+    max-width: 95vw;
+    max-height: 80vh;
+  }
+}
