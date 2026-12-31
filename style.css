@@ -115,3 +115,6 @@ body.lightbox-open {
     max-height: 80vh;
   }
 }
+#products .product img {
+  cursor: zoom-in;
+}
